@@ -1,6 +1,2 @@
 User-agent: *
-Disallow: /
-Allow: /cv.html
-Allow: /research.html
-
-Sitemap: https://otabekpulatov.com/sitemap.xml
+Allow: /
